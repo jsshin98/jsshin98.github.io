@@ -129,6 +129,10 @@
         <input type="checkbox" id="news-more" class="news-toggle">
         <ul class="news-list">
           <li>
+            <div class="when">Dec 2026</div>
+            <div class="what"><a href="https://arxiv.org/abs/2301.00555" target="_blank" rel="noopener">Scene Structure Guidance Network</a> has been accepted at <strong>International Journal of Computer Vision (IJCV)</strong>! 🎉</div>
+          </li>
+          <li>
             <div class="when">Sep 2026</div>
             <div class="what"><a href="https://jsshin.com/ComPose/" target="_blank" rel="noopener">ComPose</a> has been accepted at <strong>NeurIPS 2026</strong>! 🎉</div>
           </li>
@@ -214,7 +218,7 @@
 
           <div class="col-md-6 col-lg-3">
             <div class="interest">
-              <i class="bx bx-cube-alt"></i>
+              <img class="demo" src="assets/img/ri_piavatar_punch.gif" alt="Physically interactive avatar punching a ball (PIAvatar)">
               <span class="bar"></span>
               <h4>3D Vision and Digital Twin Systems</h4>
               <p>Human & Scene Reconstruction, 3D Gaussian Splatting, Physical World Modeling</p>
@@ -223,7 +227,7 @@
 
           <div class="col-md-6 col-lg-3">
             <div class="interest">
-              <i class="bx bx-bot"></i>
+              <img class="demo" src="assets/img/ri_compose_juice.gif" alt="Robot reproducing juice pouring tracked from an internet video (ComPose)">
               <span class="bar"></span>
               <h4>Embodied Perception and Physical AI</h4>
               <p>Physically Interactive Avatars, Human Motion Modeling, Vision-based Perception for Robotic Systems and Edge AI Deployment</p>
@@ -232,7 +236,7 @@
 
           <div class="col-md-6 col-lg-3">
             <div class="interest">
-              <i class="bi bi-image"></i>
+              <img class="demo" src="assets/img/ri_realtime_denoise.gif" alt="Real-time image denoising on a Jetson AGX Orin">
               <span class="bar"></span>
               <h4>Computational Photography</h4>
               <p>Camera ISP Modeling, Image Restoration, Image Harmonization</p>
@@ -241,7 +245,7 @@
 
           <div class="col-md-6 col-lg-3">
             <div class="interest">
-              <i class="bi bi-magic"></i>
+              <img class="demo" src="assets/img/ri_color_grading.gif" alt="Reference-based video color grading">
               <span class="bar"></span>
               <h4>Generative AI for Visual Content Creation</h4>
               <p>Diffusion-based Image/Video Enhancement, Video Color Grading</p>
@@ -323,6 +327,45 @@
 
         <div class="row portfolio-container">
 
+          <div class="portfolio-item filter-jour">
+            <div class="portfolio-wrap">
+              <div class="row">
+                <div class="col-lg-2 col-md-3 col-sm-4 col-xs-6">
+                  <img data-src="assets/img/ijcv_ssgnet_live.gif" src="assets/img/ijcv_ssgnet_live.gif" class="img-fluid my-sm-1">
+                </div>
+                <div class="col-lg-10 col-md-9 col-sm-8 col-xs-6">
+                  <h4 class="title">Scene Structure Guidance Network: Unfolding Graph Partitioning into Spatial Feature Learning</h4>
+                  <p class="author"><b>Jisu Shin</b>, Seunghyun Shin, and Hae-Gon Jeon</p>
+                  <p class="description"><b>International Journal of Computer Vision (IJCV), 2026</b></p>
+                  <div class="link">
+                    <a class="btn btn-outline-secondary btn-sm" target="_blank" href="https://arxiv.org/abs/2301.00555"><i class="bi bi-file-earmark-pdf-fill"></i> Paper</a>
+                    <a class="btn btn-outline-secondary btn-sm" target="_blank" href="https://github.com/jsshin98/SSGNet"><i class="bi bi-github"></i> Code</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="portfolio-item filter-rev">
+            <div class="portfolio-wrap">
+              <div class="row">
+                <div class="col-lg-2 col-md-3 col-sm-4 col-xs-6">
+                  <img data-src="assets/img/acg_crowd.gif" src="assets/img/acg_crowd.gif" class="img-fluid my-sm-1">
+                </div>
+                <div class="col-lg-10 col-md-9 col-sm-8 col-xs-6">
+                  <h4 class="title">Attribute-Aware Crowd Generation</h4>
+                  <p class="author">JunGyu Lee*, Chaemin Hwang*, <b>Jisu Shin</b>, Seunghyun Shin, and Hae-Gon Jeon (* equal contribution)</p>
+                  <p class="description"><b>Under Review</b></p>
+                  <div class="link">
+                    <a class="btn btn-outline-secondary btn-sm" target="_blank" href="https://arxiv.org/abs/2611.37014"><i class="bi bi-file-earmark-pdf-fill"></i> Paper</a>
+                    <a class="btn btn-outline-secondary btn-sm" target="_blank" href="https://jungyu0413.github.io/ACG/"><i class="bi bi-file-earmark-pdf-fill"></i> Project Page</a>
+                    <a class="btn btn-outline-secondary btn-sm" target="_blank" href="https://github.com/jungyu0413/ACG"><i class="bi bi-github"></i> Code</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
           <div class="portfolio-item filter-rev">
             <div class="portfolio-wrap">
               <div class="row">
@@ -356,6 +399,24 @@
                   <div class="link">
                     <a class="btn btn-outline-secondary btn-sm" target="_blank" href="https://arxiv.org/abs/2610.09827"><i class="bi bi-file-earmark-pdf-fill"></i> Paper</a>
                     <!-- <a class="btn btn-outline-secondary btn-sm" target="_blank" href=""><i class="bi bi-github"></i> Code</a> -->
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="portfolio-item filter-rev">
+            <div class="portfolio-wrap">
+              <div class="row">
+                <div class="col-lg-2 col-md-3 col-sm-4 col-xs-6">
+                  <img src="assets/img/essd_xco2.jpg" class="img-fluid my-sm-1">
+                </div>
+                <div class="col-lg-10 col-md-9 col-sm-8 col-xs-6">
+                  <h4 class="title">Observation-driven deep learning reconstruction of seamless 0.1&deg; XCO<sub>2</sub> over East Asia (2021&ndash;2025) constrained by geostationary diurnal NO<sub>2</sub></h4>
+                  <p class="author">Mina Kim, <b>Jisu Shin</b>, Rokjin J. Park, and Hae-Gon Jeon</p>
+                  <p class="description"><b>Under Review</b></p>
+                  <div class="link">
+                    <!-- <a class="btn btn-outline-secondary btn-sm" target="_blank" href=""><i class="bi bi-file-earmark-pdf-fill"></i> Paper</a> -->
                   </div>
                 </div>
               </div>
@@ -453,7 +514,7 @@
             <div class="portfolio-wrap">
               <div class="row">
                 <div class="col-lg-2 col-md-3 col-sm-4 col-xs-6">
-                  <img src="assets/img/off_the_grid.jpg" class="img-fluid my-sm-1">
+                  <img data-src="assets/img/otg_bullet.gif" src="assets/img/otg_bullet.gif" class="img-fluid my-sm-1" loading="lazy">
                 </div>
                 <div class="col-lg-10 col-md-9 col-sm-8 col-xs-6">
                   <h4 class="title">Off the Grid: Detection of Primitives for Feed-Forward 3D Gaussian Splatting</h4>
@@ -474,7 +535,7 @@
             <div class="portfolio-wrap">
               <div class="row">
                 <div class="col-lg-2 col-md-3 col-sm-4 col-xs-6">
-                  <img src="assets/img/chroma.png" class="img-fluid my-sm-1">
+                  <img data-src="assets/img/chroma_compare.gif" src="assets/img/chroma_compare.gif" class="img-fluid my-sm-1" loading="lazy">
                 </div>
                 <div class="col-lg-10 col-md-9 col-sm-8 col-xs-6">
                   <h4 class="title">CHROMA: Consistent Harmonization of Multi-View Appearance via Bilateral Grid Prediction</h4>
@@ -494,7 +555,7 @@
             <div class="portfolio-wrap">
               <div class="row">
                 <div class="col-lg-2 col-md-3 col-sm-4 col-xs-6">
-                  <img src="assets/img/video_color_frames.png" class="img-fluid my-sm-1">
+                  <img data-src="assets/img/vcg_compare.gif" src="assets/img/vcg_compare.gif" class="img-fluid my-sm-1" loading="lazy">
                 </div>
                 <div class="col-lg-10 col-md-9 col-sm-8 col-xs-6">
                   <h4 class="title">Video Color Grading via Look-Up Table Generation</h4>
@@ -591,24 +652,6 @@
             </div>
           </div>
 
-          <div class="portfolio-item filter-jour filter-rev">
-            <div class="portfolio-wrap">
-              <div class="row">
-                <div class="col-lg-2 col-md-3 col-sm-4 col-xs-6">
-                  <img src="assets/img/ssgnet_jetson.png" class="img-fluid my-sm-1">
-                </div>
-                <div class="col-lg-10 col-md-9 col-sm-8 col-xs-6">
-                  <h4 class="title">Scene Structure Guidance Network: Unfolding Graph Partitioning into Pixel-Wise Feature Learning</h4>
-                  <p class="author"><b>Jisu Shin</b>, Seunghyun Shin, and Hae-Gon Jeon</p>
-                  <p class="description"><b>Under Review</b></p>
-                  <div class="link">
-                    <a class="btn btn-outline-secondary btn-sm" target="_blank" href="https://arxiv.org/abs/2301.00555"><i class="bi bi-file-earmark-pdf-fill"></i> Paper</a>
-                    <!-- <a class="btn btn-outline-secondary btn-sm" target="_blank" href="https://github.com/jsshin98/CanonicalFusion"><i class="bi bi-github"></i> Code</a> -->
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
         </div>
 
       </div>
@@ -705,6 +748,7 @@
         <div class="service-content"><!--data-aos="fade-up"-->
           <h3 class="service-title">Honors & Awards</h3>
           <ul>
+            <li>Scholarship Funding - RA Student Research Achievement Scholarship, Department of AI, GIST, Dec 2026</li>
             <li>Selected for the Doctoral Colloquium and received the Best Presentation Award, Korean Conference on Computer Vision (KCCV), Aug 2026</li>
             <li>Selected as Outstanding Reviewer, European Conference on Computer Vision (ECCV), 2026</li>
             <li>Travel Scholarship Funding - ICLR-26 Student Scholarship, Rio de Janeiro, Brazil, Apr 2026</li>
@@ -738,7 +782,7 @@
           <h3 class="service-title">Conference Reviewer</h3>
           <ul>
             <li>Neural Information Processing Systems (NeurIPS) - 2026</li>
-            <li>IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) - 2024, 2025, 2026</li>
+            <li>IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) - 2024, 2025, 2026, 2027</li>
             <li>IEEE/CVF European Conference on Computer Vision (ECCV) - 2026</li>
             <li>International Conference on Learning Representations (ICLR) - 2026, 2027</li>
             <li>The Association for the Advancement of Artificial Intelligence (AAAI) - 2025, 2026, 2027</li>
