@@ -92,10 +92,11 @@
           <div class="image col-xl-2 d-flex align-items-stretch justify-content-center justify-content-lg-start"><img src="assets/img/profile.jpg" class="img-fluid" alt="Jisu Shin"></div>
           <div class="col-xl-10 ps-0 ps-lg-4 pe-lg-1 d-flex align-items-stretch">
             <div class="content d-flex flex-column justify-content-center">
-              <h3>PhD candidate in the Department of AI
+              <h3>Ph.D. in the Department of AI, GIST (Feb. 2027)
               </h3>
               <p>
-                I am a Ph.D. candidate in the Department of AI, <a href="https://www.gist.ac.kr/" target="_blank" rel="noopener">GIST</a>, advised by Prof. Hae-Gon Jeon.
+                I have successfully defended my Ph.D. dissertation in the Department of AI, <a href="https://www.gist.ac.kr/" target="_blank" rel="noopener">GIST</a>, advised by Prof. Hae-Gon Jeon,
+                and will receive my Ph.D. degree in February 2027.
                 I am currently conducting my research at Yonsei University, South Korea.
               </p>
               <p>
@@ -130,7 +131,7 @@
         <ul class="news-list">
           <li>
             <div class="when">Dec 2026</div>
-            <div class="what"><a href="https://arxiv.org/abs/2301.00555" target="_blank" rel="noopener">SSGNet++</a> has been accepted at <strong>International Journal of Computer Vision (IJCV)</strong>! 🎉</div>
+            <div class="what"><span class="paper">SSGNet++</span> has been accepted at <strong>International Journal of Computer Vision (IJCV)</strong>! 🎉</div>
           </li>
           <li>
             <div class="when">Sep 2026</div>
@@ -220,8 +221,8 @@
             <div class="interest">
               <video class="demo" src="assets/img/ri_human_3d.mp4" poster="assets/img/ri_human_3d.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Physically interactive avatar (PIAvatar) and an animated avatar reconstructed by CanonicalFusion"></video>
               <span class="bar"></span>
-              <h4>3D Vision and Digital Twin Systems</h4>
-              <p>Human & Scene Reconstruction, 3D Gaussian Splatting, Physical World Modeling</p>
+              <h4>3D Vision and Digital Twins</h4>
+              <p>Human & Scene Reconstruction, 3D Gaussian Splatting, Physics-based Avatars</p>
             </div>
           </div>
 
@@ -230,7 +231,7 @@
               <video class="demo" src="assets/img/ri_compose_juice.mp4" poster="assets/img/ri_compose_juice.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Robot reproducing juice pouring tracked from an internet video (ComPose)"></video>
               <span class="bar"></span>
               <h4>Embodied Perception and Physical AI</h4>
-              <p>Physically Interactive Avatars, Human Motion Modeling, Vision-based Perception for Robotic Systems and Edge AI Deployment</p>
+              <p>Hand-Object Interaction, Human & Crowd Motion, Robot Learning from Video</p>
             </div>
           </div>
 
@@ -239,7 +240,7 @@
               <video class="demo" src="assets/img/ri_realtime_denoise.mp4" poster="assets/img/ri_realtime_denoise.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Real-time image denoising on a Jetson AGX Orin"></video>
               <span class="bar"></span>
               <h4>Computational Photography</h4>
-              <p>Camera ISP Modeling, Image Restoration, Image Harmonization</p>
+              <p>Image Restoration, Camera ISP Modeling, On-device Inference</p>
             </div>
           </div>
 
@@ -338,8 +339,8 @@
                   <p class="author"><b>Jisu Shin</b>, Seunghyun Shin, and Hae-Gon Jeon</p>
                   <p class="description"><b>International Journal of Computer Vision (IJCV), 2026</b></p>
                   <div class="link">
-                    <a class="btn btn-outline-secondary btn-sm" target="_blank" href="https://arxiv.org/abs/2301.00555"><i class="bi bi-file-earmark-pdf-fill"></i> Paper</a>
-                    <a class="btn btn-outline-secondary btn-sm" target="_blank" href="https://github.com/jsshin98/SSGNet"><i class="bi bi-github"></i> Code</a>
+                    <!-- <a class="btn btn-outline-secondary btn-sm" target="_blank" href=""><i class="bi bi-file-earmark-pdf-fill"></i> Paper</a> -->
+                    <!-- <a class="btn btn-outline-secondary btn-sm" target="_blank" href=""><i class="bi bi-github"></i> Code</a> -->
                   </div>
                 </div>
               </div>
@@ -414,7 +415,10 @@
             <div class="portfolio-wrap">
               <div class="row">
                 <div class="col-lg-2 col-md-3 col-sm-4 col-xs-6">
-                  <img src="assets/img/essd_xco2.jpg" class="img-fluid my-sm-1">
+                  <div class="thumb-tags">
+                    <img src="assets/img/essd_xco2_split.jpg" class="img-fluid my-sm-1" alt="Observed XCO2 with gaps and the reconstructed seamless XCO2 field">
+                    <span class="cmp-tag top l">Observed XCO<sub>2</sub></span><span class="cmp-tag r">Reconstructed XCO<sub>2</sub></span>
+                  </div>
                 </div>
                 <div class="col-lg-10 col-md-9 col-sm-8 col-xs-6">
                   <h4 class="title">Observation-driven deep learning reconstruction of seamless 0.1&deg; XCO<sub>2</sub> over East Asia (2021&ndash;2025) constrained by geostationary diurnal NO<sub>2</sub></h4>
@@ -433,7 +437,11 @@
             <div class="portfolio-wrap">
               <div class="row">
                 <div class="col-lg-2 col-md-3 col-sm-4 col-xs-6">
-                  <img data-src="assets/img/compose.gif" src="assets/img/compose.gif" class="img-fluid my-sm-1">                </div>
+                  <div class="thumb-tags">
+                    <video src="assets/img/compose_demo.mp4" poster="assets/img/compose_demo.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Internet videos and the robot reproducing the tracked object motion"></video>
+                    <span class="cmp-tag top l">Input video</span><span class="cmp-tag top mid">Robot</span>
+                  </div>
+                </div>
                 <div class="col-lg-10 col-md-9 col-sm-8 col-xs-6">
                   <h4 class="title">ComPose: When to Trust Hands for Object Pose Tracking</h4>
                   <p class="author"><b>Jisu Shin</b>, Junoh Lee, JunGyu Lee, Inhwan Bae, Dohyeon Lee, Hokyun Im, Youngwoon Lee, and Hae-Gon Jeon</p>
@@ -735,7 +743,7 @@
             <h3 class="resume-title">Education</h3>
             <div class="resume-item">
               <h4>PhD, Department of AI</h4>
-              <h5>2021 - Present</h5>
+              <h5>2021 - Feb. 2027</h5>
               <p><em>Gwangju Institute of Science and Technology, Gwangju, South Korea</em></p>
               <p>Advisor: Prof. Hae-Gon Jeon</p>
             </div>

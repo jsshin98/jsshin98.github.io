@@ -1047,6 +1047,24 @@ section {
   right: 4px;
 }
 
+.thumb-tags {
+  position: relative;
+}
+
+.cmp-tag.top {
+  top: 4px;
+  bottom: auto;
+}
+
+.cmp-tag.mid {
+  left: calc(50% + 4px);
+}
+
+.cmp-tag sub {
+  font-size: 75%;
+  line-height: 0;
+}
+
 .cmp-inset {
   position: absolute;
   top: 4px;
