@@ -943,6 +943,141 @@ section {
   object-fit: cover;
 }
 
+/* drag-to-compare thumbnails (assets/js/compare.js) */
+.cmp {
+  --split: 50%;
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  border-radius: 3px;
+  background: #1b1f24;
+  cursor: ew-resize;
+  touch-action: pan-y;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.cmp:focus-visible {
+  outline: 2px solid #d43076;
+  outline-offset: 2px;
+}
+
+.portfolio .portfolio-item .cmp video,
+.cmp canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  aspect-ratio: auto;
+}
+
+.portfolio .portfolio-item .cmp video {
+  object-fit: cover;
+  object-position: 0 50%;
+}
+
+.cmp canvas {
+  display: block;
+}
+
+.cmp-line {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: var(--split);
+  width: 2px;
+  margin-left: -1px;
+  background: #fff;
+  box-shadow: 0 0 3px rgba(0, 0, 0, 0.55);
+  pointer-events: none;
+}
+
+.cmp-knob {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 18px;
+  height: 18px;
+  margin: -9px 0 0 -9px;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.45);
+}
+
+.cmp-knob::before,
+.cmp-knob::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  margin-top: -3px;
+  border: 3px solid transparent;
+}
+
+.cmp-knob::before {
+  left: 2px;
+  border-right: 4px solid #2c4964;
+}
+
+.cmp-knob::after {
+  right: 2px;
+  border-left: 4px solid #2c4964;
+}
+
+.cmp-tag {
+  position: absolute;
+  bottom: 4px;
+  padding: 2px 5px;
+  border-radius: 3px;
+  background: rgba(20, 28, 38, 0.78);
+  color: #fff;
+  font-family: "Poppins", sans-serif;
+  font-size: 9px;
+  font-weight: 600;
+  line-height: 1.3;
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+.cmp-tag.l {
+  left: 4px;
+}
+
+.cmp-tag.r {
+  right: 4px;
+}
+
+.cmp-inset {
+  position: absolute;
+  top: 4px;
+  right: 4px;
+  width: 30%;
+  pointer-events: none;
+}
+
+.portfolio .portfolio-item .cmp-inset img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border: 1px solid #fff;
+  border-radius: 2px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.4);
+}
+
+.cmp-inset span {
+  display: block;
+  margin-top: 1px;
+  color: #fff;
+  font-family: "Poppins", sans-serif;
+  font-size: 8px;
+  font-weight: 600;
+  line-height: 1.2;
+  text-align: center;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.9);
+}
+
 .portfolio .portfolio-item .title {
   font-family: "Poppins", sans-serif;
   font-size: 18px;

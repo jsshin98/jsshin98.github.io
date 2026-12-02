@@ -130,7 +130,7 @@
         <ul class="news-list">
           <li>
             <div class="when">Dec 2026</div>
-            <div class="what"><a href="https://arxiv.org/abs/2301.00555" target="_blank" rel="noopener">Scene Structure Guidance Network</a> has been accepted at <strong>International Journal of Computer Vision (IJCV)</strong>! 🎉</div>
+            <div class="what"><a href="https://arxiv.org/abs/2301.00555" target="_blank" rel="noopener">SSGNet++</a> has been accepted at <strong>International Journal of Computer Vision (IJCV)</strong>! 🎉</div>
           </li>
           <li>
             <div class="when">Sep 2026</div>
@@ -218,7 +218,7 @@
 
           <div class="col-md-6 col-lg-3">
             <div class="interest">
-              <img class="demo" src="assets/img/ri_piavatar_punch.gif" alt="Physically interactive avatar punching a ball (PIAvatar)">
+              <video class="demo" src="assets/img/ri_human_3d.mp4" poster="assets/img/ri_human_3d.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Physically interactive avatar (PIAvatar) and an animated avatar reconstructed by CanonicalFusion"></video>
               <span class="bar"></span>
               <h4>3D Vision and Digital Twin Systems</h4>
               <p>Human & Scene Reconstruction, 3D Gaussian Splatting, Physical World Modeling</p>
@@ -227,7 +227,7 @@
 
           <div class="col-md-6 col-lg-3">
             <div class="interest">
-              <img class="demo" src="assets/img/ri_compose_juice.gif" alt="Robot reproducing juice pouring tracked from an internet video (ComPose)">
+              <video class="demo" src="assets/img/ri_compose_juice.mp4" poster="assets/img/ri_compose_juice.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Robot reproducing juice pouring tracked from an internet video (ComPose)"></video>
               <span class="bar"></span>
               <h4>Embodied Perception and Physical AI</h4>
               <p>Physically Interactive Avatars, Human Motion Modeling, Vision-based Perception for Robotic Systems and Edge AI Deployment</p>
@@ -236,7 +236,7 @@
 
           <div class="col-md-6 col-lg-3">
             <div class="interest">
-              <img class="demo" src="assets/img/ri_realtime_denoise.gif" alt="Real-time image denoising on a Jetson AGX Orin">
+              <video class="demo" src="assets/img/ri_realtime_denoise.mp4" poster="assets/img/ri_realtime_denoise.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Real-time image denoising on a Jetson AGX Orin"></video>
               <span class="bar"></span>
               <h4>Computational Photography</h4>
               <p>Camera ISP Modeling, Image Restoration, Image Harmonization</p>
@@ -245,7 +245,7 @@
 
           <div class="col-md-6 col-lg-3">
             <div class="interest">
-              <img class="demo" src="assets/img/ri_color_grading.gif" alt="Reference-based video color grading">
+              <video class="demo" src="assets/img/ri_color_grading.mp4" poster="assets/img/ri_color_grading.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Reference-based video color grading"></video>
               <span class="bar"></span>
               <h4>Generative AI for Visual Content Creation</h4>
               <p>Diffusion-based Image/Video Enhancement, Video Color Grading</p>
@@ -331,7 +331,7 @@
             <div class="portfolio-wrap">
               <div class="row">
                 <div class="col-lg-2 col-md-3 col-sm-4 col-xs-6">
-                  <img data-src="assets/img/ijcv_ssgnet_live.gif" src="assets/img/ijcv_ssgnet_live.gif" class="img-fluid my-sm-1">
+                  <img data-src="assets/img/ijcv_ssgnet_zoom.gif" src="assets/img/ijcv_ssgnet_zoom.gif" class="img-fluid my-sm-1">
                 </div>
                 <div class="col-lg-10 col-md-9 col-sm-8 col-xs-6">
                   <h4 class="title">Scene Structure Guidance Network: Unfolding Graph Partitioning into Spatial Feature Learning</h4>
@@ -350,7 +350,7 @@
             <div class="portfolio-wrap">
               <div class="row">
                 <div class="col-lg-2 col-md-3 col-sm-4 col-xs-6">
-                  <img data-src="assets/img/acg_crowd.gif" src="assets/img/acg_crowd.gif" class="img-fluid my-sm-1">
+                  <img data-src="assets/img/acg_crowd_zoom.gif" src="assets/img/acg_crowd_zoom.gif" class="img-fluid my-sm-1">
                 </div>
                 <div class="col-lg-10 col-md-9 col-sm-8 col-xs-6">
                   <h4 class="title">Attribute-Aware Crowd Generation</h4>
@@ -370,7 +370,12 @@
             <div class="portfolio-wrap">
               <div class="row">
                 <div class="col-lg-2 col-md-3 col-sm-4 col-xs-6">
-                  <img data-src="assets/img/ctrl_cwm.gif" src="assets/img/ctrl_cwm.gif" class="img-fluid my-sm-1">
+                  <div class="cmp" data-start="50" tabindex="0" role="slider" aria-label="Drag to compare the crowd without and with run-time control" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
+                    <video src="assets/img/ctrl_cwm_cmp.mp4" poster="assets/img/ctrl_cwm_cmp.jpg" muted loop playsinline preload="metadata"></video>
+                    <canvas aria-hidden="true"></canvas>
+                    <span class="cmp-line" aria-hidden="true"><span class="cmp-knob"></span></span>
+                    <span class="cmp-tag l">w/o control</span><span class="cmp-tag r">w/ control</span>
+                  </div>
                 </div>
                 <div class="col-lg-10 col-md-9 col-sm-8 col-xs-6">
                   <h4 class="title">Controllable Crowd Generation through World-Model Planning</h4>
@@ -413,10 +418,11 @@
                 </div>
                 <div class="col-lg-10 col-md-9 col-sm-8 col-xs-6">
                   <h4 class="title">Observation-driven deep learning reconstruction of seamless 0.1&deg; XCO<sub>2</sub> over East Asia (2021&ndash;2025) constrained by geostationary diurnal NO<sub>2</sub></h4>
-                  <p class="author">Mina Kim, <b>Jisu Shin</b>, Rokjin J. Park, and Hae-Gon Jeon</p>
+                  <p class="author">Mina Kim*, <b>Jisu Shin*</b>, Rokjin J. Park, and Hae-Gon Jeon (* equal contribution)</p>
                   <p class="description"><b>Under Review</b></p>
                   <div class="link">
                     <!-- <a class="btn btn-outline-secondary btn-sm" target="_blank" href=""><i class="bi bi-file-earmark-pdf-fill"></i> Paper</a> -->
+                    <a class="btn btn-outline-secondary btn-sm" target="_blank" href="https://zenodo.org/records/24552522"><i class="bi bi-database"></i> Dataset</a>
                   </div>
                 </div>
               </div>
@@ -501,7 +507,6 @@
                   <div class="link">
                     <a class="btn btn-outline-secondary btn-sm" target="_blank" href=""><i class="bi bi-file-earmark-pdf-fill"></i> Paper</a> 
                     <!-- <a class="btn btn-outline-secondary btn-sm" target="_blank" href=""><i class="bi bi-file-text"></i> ICCV</a> -->
-                    <a class="btn btn-outline-secondary btn-sm" target="_blank" href=""><i class="bi bi-file-earmark-pdf-fill"></i> Project Page</a>
                     <a class="btn btn-outline-secondary btn-sm" target="_blank" href="https://github.com/jungucho92/script2shot"><i class="bi bi-github"></i> Code</a>
                   </div>
                 </div>
@@ -535,7 +540,12 @@
             <div class="portfolio-wrap">
               <div class="row">
                 <div class="col-lg-2 col-md-3 col-sm-4 col-xs-6">
-                  <img data-src="assets/img/chroma_compare.gif" src="assets/img/chroma_compare.gif" class="img-fluid my-sm-1" loading="lazy">
+                  <div class="cmp" data-start="50" tabindex="0" role="slider" aria-label="Drag to compare 3DGS and 3DGS with CHROMA" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
+                    <video src="assets/img/chroma_cmp.mp4" poster="assets/img/chroma_cmp.jpg" muted loop playsinline preload="metadata"></video>
+                    <canvas aria-hidden="true"></canvas>
+                    <span class="cmp-line" aria-hidden="true"><span class="cmp-knob"></span></span>
+                    <span class="cmp-tag l">3DGS</span><span class="cmp-tag r">3DGS + Ours</span>
+                  </div>
                 </div>
                 <div class="col-lg-10 col-md-9 col-sm-8 col-xs-6">
                   <h4 class="title">CHROMA: Consistent Harmonization of Multi-View Appearance via Bilateral Grid Prediction</h4>
@@ -555,7 +565,13 @@
             <div class="portfolio-wrap">
               <div class="row">
                 <div class="col-lg-2 col-md-3 col-sm-4 col-xs-6">
-                  <img data-src="assets/img/vcg_compare.gif" src="assets/img/vcg_compare.gif" class="img-fluid my-sm-1" loading="lazy">
+                  <div class="cmp" data-start="50" tabindex="0" role="slider" aria-label="Drag to compare the input video and the graded video" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
+                    <video src="assets/img/vcg_cmp.mp4" poster="assets/img/vcg_cmp.jpg" muted loop playsinline preload="metadata"></video>
+                    <canvas aria-hidden="true"></canvas>
+                    <span class="cmp-inset" aria-hidden="true"><img src="assets/img/vcg_reference.jpg" alt=""><span>Reference</span></span>
+                    <span class="cmp-line" aria-hidden="true"><span class="cmp-knob"></span></span>
+                    <span class="cmp-tag l">Input</span><span class="cmp-tag r">Graded</span>
+                  </div>
                 </div>
                 <div class="col-lg-10 col-md-9 col-sm-8 col-xs-6">
                   <h4 class="title">Video Color Grading via Look-Up Table Generation</h4>
@@ -958,6 +974,7 @@
 
   <!-- Template Main JS File -->
   <script src="assets/js/main.js"></script>
+  <script src="assets/js/compare.js"></script>
   
   <!-- Email Obfuscator -->
   <script type="text/javascript">
